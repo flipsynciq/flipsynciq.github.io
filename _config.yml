@@ -1,0 +1,15 @@
+title: "FlipSync IQ: Property Flipping Notes"
+description: "Practical notes on feasibility, reno budgets and running a house flip."
+url: "https://flipsynciq.github.io"
+author: "Sarabjeet Kaur"
+lang: en-AU
+theme: minima
+timezone: Australia/Melbourne
+future: true
+permalink: /:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
